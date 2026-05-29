@@ -1,2 +1,0 @@
-﻿random_state,test_size,split,imputation,measurement_noise_std_ratio,random_noise_feature_count,final_feature_count
-42,0.2,stratified,median fitted on training set,0.35,30,60
