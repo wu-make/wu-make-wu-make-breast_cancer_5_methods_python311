@@ -1,0 +1,17 @@
+GA generation 01/10, best_fitness=0.9655, selected=13
+GA generation 02/10, best_fitness=0.9721, selected=16
+GA generation 03/10, best_fitness=0.9721, selected=16
+GA generation 04/10, best_fitness=0.9735, selected=14
+GA generation 05/10, best_fitness=0.9735, selected=14
+GA generation 06/10, best_fitness=0.9748, selected=12
+GA generation 07/10, best_fitness=0.9748, selected=12
+GA generation 08/10, best_fitness=0.9748, selected=12
+GA generation 09/10, best_fitness=0.9814, selected=15
+GA generation 10/10, best_fitness=0.9814, selected=15
+
+C_ga_svm {'Accuracy': 0.9649122807017544, 'Precision': 0.9722222222222222, 'Recall': 0.9722222222222222, 'F1-score': 0.9722222222222222, 'AUC': 0.9953703703703705, 'Train Time(s)': 0.026418447494506836, 'Inference Time(s)': 0.0018253326416015625}
+Selected features: ['mean radius' 'mean texture' 'mean area' 'mean compactness'
+ 'mean fractal dimension' 'radius error' 'compactness error'
+ 'concave points error' 'fractal dimension error' 'worst radius'
+ 'worst texture' 'worst area' 'worst smoothness' 'worst concavity'
+ 'worst concave points']

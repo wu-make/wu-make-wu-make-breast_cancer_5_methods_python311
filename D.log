@@ -1,0 +1,17 @@
+PSO iteration 01/10, best_fitness=0.9721, selected=16, C=483.1319, gamma=0.001603
+PSO iteration 02/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 03/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 04/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 05/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 06/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 07/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 08/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 09/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+PSO iteration 10/10, best_fitness=0.9814, selected=15, C=1000.0000, gamma=0.001698
+
+D_pso_svm {'Accuracy': 0.9736842105263158, 'Precision': 0.9859154929577465, 'Recall': 0.9722222222222222, 'F1-score': 0.9790209790209791, 'AUC': 0.9963624338624338, 'Train Time(s)': 0.022156953811645508, 'Inference Time(s)': 0.0012278556823730469}
+Selected features: ['mean texture' 'mean smoothness' 'mean concavity' 'mean concave points'
+ 'mean fractal dimension' 'texture error' 'area error'
+ 'concave points error' 'symmetry error' 'fractal dimension error'
+ 'worst radius' 'worst texture' 'worst smoothness' 'worst compactness'
+ 'worst symmetry']

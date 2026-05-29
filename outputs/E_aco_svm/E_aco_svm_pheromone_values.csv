@@ -1,0 +1,61 @@
+﻿feature_index,feature_name,final_pheromone,selected
+0,mean radius,0.95,True
+1,mean texture,0.95,True
+2,mean perimeter,0.95,True
+3,mean area,0.257844330107958,False
+4,mean smoothness,0.05368709120000003,False
+5,mean compactness,0.95,True
+6,mean concavity,0.95,True
+7,mean concave points,0.05368709120000003,False
+8,mean symmetry,0.95,True
+9,mean fractal dimension,0.171571534865965,False
+10,radius error,0.09364261977824564,False
+11,texture error,0.9043649271466668,False
+12,perimeter error,0.95,True
+13,area error,0.5624840232870176,False
+14,smoothness error,0.95,True
+15,compactness error,0.95,True
+16,concavity error,0.95,True
+17,concave points error,0.95,True
+18,symmetry error,0.95,True
+19,fractal dimension error,0.44671705891929836,False
+20,worst radius,0.95,True
+21,worst texture,0.95,True
+22,worst perimeter,0.3082045312,False
+23,worst area,0.95,True
+24,worst smoothness,0.10410397923076498,False
+25,worst compactness,0.09364261977824564,False
+26,worst concavity,0.95,True
+27,worst concave points,0.95,True
+28,worst symmetry,0.95,True
+29,worst fractal dimension,0.05368709120000003,False
+30,random_noise_01,0.95,True
+31,random_noise_02,0.05368709120000003,False
+32,random_noise_03,0.13161600628771936,False
+33,random_noise_04,0.95,True
+34,random_noise_05,0.95,True
+35,random_noise_06,0.905921970526316,False
+36,random_noise_07,0.95,True
+37,random_noise_08,0.95,True
+38,random_noise_09,0.28535635716491237,False
+39,random_noise_10,0.23564578312982465,False
+40,random_noise_11,0.5585158043396493,False
+41,random_noise_12,0.95,True
+42,random_noise_13,0.95,True
+43,random_noise_14,0.95,True
+44,random_noise_15,0.09364261977824564,False
+45,random_noise_16,0.13161600628771936,False
+46,random_noise_17,0.95,True
+47,random_noise_18,0.336601583831579,False
+48,random_noise_19,0.95,True
+49,random_noise_20,0.05368709120000003,False
+50,random_noise_21,0.95,True
+51,random_noise_22,0.1665126473009404,False
+52,random_noise_23,0.95,True
+53,random_noise_24,0.95,True
+54,random_noise_25,0.95,True
+55,random_noise_26,0.95,True
+56,random_noise_27,0.95,True
+57,random_noise_28,0.95,True
+58,random_noise_29,0.95,True
+59,random_noise_30,0.95,True

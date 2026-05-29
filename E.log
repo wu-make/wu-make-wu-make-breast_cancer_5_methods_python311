@@ -1,0 +1,18 @@
+ACO iteration 01/10, best_fitness=0.9728, selected=15, mean_pheromone=0.5946
+ACO iteration 02/10, best_fitness=0.9728, selected=15, mean_pheromone=0.6509
+ACO iteration 03/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7042
+ACO iteration 04/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7444
+ACO iteration 05/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7469
+ACO iteration 06/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7616
+ACO iteration 07/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7685
+ACO iteration 08/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7545
+ACO iteration 09/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7563
+ACO iteration 10/10, best_fitness=0.9781, selected=20, mean_pheromone=0.7512
+
+E_aco_svm {'Accuracy': 0.9736842105263158, 'Precision': 0.9859154929577465, 'Recall': 0.9722222222222222, 'F1-score': 0.9790209790209791, 'AUC': 0.9986772486772486, 'Train Time(s)': 0.022135019302368164, 'Inference Time(s)': 0.0017888545989990234}
+Selected features: ['mean radius' 'mean texture' 'mean compactness' 'mean concavity'
+ 'mean fractal dimension' 'radius error' 'texture error' 'perimeter error'
+ 'smoothness error' 'compactness error' 'concavity error'
+ 'concave points error' 'fractal dimension error' 'worst radius'
+ 'worst texture' 'worst area' 'worst smoothness' 'worst compactness'
+ 'worst concavity' 'worst fractal dimension']

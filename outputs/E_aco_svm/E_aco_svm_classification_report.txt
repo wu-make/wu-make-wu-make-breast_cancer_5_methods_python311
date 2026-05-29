@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+   malignant     0.9091    0.9524    0.9302        42
+      benign     0.9714    0.9444    0.9577        72
+
+    accuracy                         0.9474       114
+   macro avg     0.9403    0.9484    0.9440       114
+weighted avg     0.9485    0.9474    0.9476       114

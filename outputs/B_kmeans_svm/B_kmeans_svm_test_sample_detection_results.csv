@@ -1,0 +1,3 @@
+﻿sample_index_in_test_set,true_label,predicted_label,prob_malignant,prob_benign,correct
+0,malignant,malignant,0.9999817379561373,1.8262043862688776e-05,True
+1,benign,benign,1.5082323056567757e-07,0.9999998491767693,True

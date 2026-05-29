@@ -1,0 +1,36 @@
+﻿selected_feature_index,selected_feature_name
+0,mean radius
+1,mean texture
+2,mean perimeter
+3,mean area
+4,mean smoothness
+5,mean compactness
+6,mean concavity
+8,mean symmetry
+17,concave points error
+19,fractal dimension error
+20,worst radius
+24,worst smoothness
+25,worst compactness
+26,worst concavity
+28,worst symmetry
+30,random_noise_01
+32,random_noise_03
+33,random_noise_04
+35,random_noise_06
+36,random_noise_07
+37,random_noise_08
+41,random_noise_12
+42,random_noise_13
+43,random_noise_14
+44,random_noise_15
+45,random_noise_16
+46,random_noise_17
+48,random_noise_19
+50,random_noise_21
+53,random_noise_24
+54,random_noise_25
+55,random_noise_26
+56,random_noise_27
+57,random_noise_28
+59,random_noise_30
